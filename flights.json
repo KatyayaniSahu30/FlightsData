@@ -1,0 +1,28 @@
+{
+  "flights": [
+    {
+      "flight_number": "AI202",
+      "flight_status": "Landed",
+      "departure_airport": "Delhi",
+      "arrival_airport": "Mumbai",
+      "departure_time": "10:00 AM",
+      "arrival_time": "12:00 PM"
+    },
+    {
+      "flight_number": "6E6359",
+      "flight_status": "Delayed",
+      "departure_airport": "Pune",
+      "arrival_airport": "Delhi",
+      "departure_time": "05:50 AM",
+      "arrival_time": "08:00 AM"
+    },
+    {
+      "flight_number": "UK933",
+      "flight_status": "Scheduled",
+      "departure_airport": "Bangalore",
+      "arrival_airport": "Kolkata",
+      "departure_time": "02:30 PM",
+      "arrival_time": "05:00 PM"
+    }
+  ]
+}
